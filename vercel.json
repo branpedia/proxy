@@ -1,8 +1,14 @@
 {
   "version": 2,
-  "functions": {
-    "api/*.js": {
-      "runtime": "edge"
+  "headers": [
+    {
+      "source": "/api/proxy",
+      "headers": [
+        {
+          "key": "Accept-Ranges",
+          "value": "bytes"
+        }
+      ]
     }
-  }
+  ]
 }
